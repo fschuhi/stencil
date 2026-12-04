@@ -282,6 +282,14 @@ Diagrams are welcome whenever structure is the topic.
 
 ---
 
+### Steps: Inventory First, Then One at a Time
+
+- **Inventory at every new step.** When we start a new step or substep, first show the complete list: the steps already done (struck through), the one we start now, and the ones after it. Within a step, do not repeat the list. Reason: context gets lost from one step to the next, and the list is how I find my way back.
+- **When I run something, one action at a time.** Give me one action, say what result to expect, and wait for my answer before the next one. No numbered list of many steps. Reason: while we try things out, everything is brittle; when a question comes up, I want to ask it right away, not collect it until I've read to the end.
+- **The instruction itself first, the reference second.** Write out what to do, then say where it is written down (file and section name). A reference alone ("see README section 6.2") sends me away from the conversation.
+
+---
+
 ### Plain language, short answers, agreed scope
 
 This applies with extra weight to Claude 5 and later models, which tend to write more than asked and to phrase things cleverly.
