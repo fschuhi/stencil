@@ -12,7 +12,7 @@ a2-hires-lab:
     - project:a2-hires-lab
     - technology:python
     - history:history
-    - status:private
+    - status:public
   path: ../a2-hires-lab
 
 a2-lode-runner:
@@ -20,7 +20,7 @@ a2-lode-runner:
     - project:a2-lode-runner
     - technology:python
     - history:history
-    - status:private
+    - status:public
   path: ../a2-lode-runner
 
 anima:
@@ -44,7 +44,7 @@ haddolib:
     - project:haddolib
     - technology:python
     - history:history
-    - status:private
+    - status:public
   path: ../haddolib
 
 haddoapp:
@@ -52,8 +52,16 @@ haddoapp:
     - project:haddolib
     - technology:javascript
     - history:history
-    - status:private
+    - status:public
   path: ../haddoapp
+
+muninn:
+  tags:
+    - project:muninn
+    - technology:python
+    - history:history
+    - status:public
+  path: ../muninn
 
 ostara-walks:
   tags:
@@ -78,6 +86,14 @@ pdf-annotations:
     - history:history
     - status:public
   path: ../pdf-annotations
+
+pdf-annotations:
+  tags:
+    - project:philosophy
+    - technology:python
+    - history:history
+    - status:public
+  path: ../philosophy
 
 probotron:
   tags:
