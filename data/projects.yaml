@@ -31,6 +31,14 @@ anima:
     - status:public
   path: ../anima
 
+boardgame-harmonies:
+  tags:
+    - project:boardgame-harmonies
+    - technology:python
+    - history:history
+    - status:private
+  path: ../boardgame-harmonies
+
 clip-tools:
   tags:
     - project:clip-tools
